@@ -1,15 +1,15 @@
 Package: comux
-Version: 1.1.18
+Version: 1.1.19
 Architecture: amd64
 Maintainer: Jeonghyeon-Ryu <axteam.sit@gmail.com>
-Installed-Size: 306746
+Installed-Size: 306752
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libasound2t64 | libasound2
 Recommends: libappindicator3-1
-Filename: pool/main/c/comux/comux_1.1.18_amd64.deb
-Size: 84241032
-MD5sum: d90194139b27c10da6c0c466322dbb85
-SHA1: ed1695aee698edcb7ec8f5dc1db20340e00684ed
-SHA256: 0a17cc6ce58c43c92f7c43748b839a0dd57bfb06035fe811fae8214d88ed4f2f
+Filename: pool/main/c/comux/comux_1.1.19_amd64.deb
+Size: 84257134
+MD5sum: 37ea58ce92b5e4bf63002dd246e37ab9
+SHA1: c7447762f3374e10d594e56bf0b4ac96d4cc0fb5
+SHA256: 63c82c432595be4e12e2eea7ca1870e0721ae6f54547f754b1fcba0b3a8b601b
 Section: default
 Priority: optional
 Homepage: https://jeonghyeon-ryu.github.io/Comux-Release/
