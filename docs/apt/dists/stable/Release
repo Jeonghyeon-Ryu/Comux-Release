@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 12:49:35 +0000
+Date: Wed, 23 Dec 2026 16:47:07 +0000
 Description: Comux — terminal multiplexer for AI agents
 Label: Comux
 Origin: Comux
 Suite: stable
 MD5Sum:
- f760edf24b5b8c143e13d4ffdc8fc9b6              192 Release
- 5c32205b3db25814f7e9c269f3d3b20e              760 main/binary-amd64/Packages
- 20375fb14f05d0acea0caad541cf6e3a              496 main/binary-amd64/Packages.gz
+ fe420dce486d3fcccd9138f424f76cdd              192 Release
+ 7b791a599255ec78c9553926cc89dabf              760 main/binary-amd64/Packages
+ d4793300bdd48c931ed8ad4f77b0723b              494 main/binary-amd64/Packages.gz
 SHA1:
- ffda65571fed3c291a383af3173156552ff9f206              192 Release
- 1109bd31d43b12137fa79cc3fd26924de1270ce5              760 main/binary-amd64/Packages
- df443e10f81af738e4bc208a5e217617a63ed9b0              496 main/binary-amd64/Packages.gz
+ 9de984d8f22a69e10624aae18746cbcff2c518da              192 Release
+ 4bc75fb1032d4ac8f780bc69ddd715f2020da9f8              760 main/binary-amd64/Packages
+ f1ec2d79476dc591520a61903089a0b3ac44ca4b              494 main/binary-amd64/Packages.gz
 SHA256:
- 75241b3259b740309751c7a7c712f31dee5c29fcebbce92dea2489d6817c45db              192 Release
- ca007988156a36bbe1d7250270cba7114c8c1b27a1abedb4297b164932612384              760 main/binary-amd64/Packages
- 4683b7ea4897442c2d0b8ecb99d88ada3beee4097a306c6c030356e6e70306eb              496 main/binary-amd64/Packages.gz
+ fb63916fbc8cf96b9dd0c7dd372df007a1126ab9a9dafc417cba9a338eb82aed              192 Release
+ 81b3fc8fa800f4a97dc6d47d1a8ae1e086cbb90fd04acec3514a1f72a6ec2d7e              760 main/binary-amd64/Packages
+ 1ced3b137339e34822679d9c6449f426be4ca3058f9fd73eb8a1904aadeb1c96              494 main/binary-amd64/Packages.gz
 SHA512:
- 8785197eac30dba116f93f25282af042a62efbbabfca1afce74701a6d983d48bf8ec36b2d7918f3656d393b6a72ff141ed0e27cd75428d5b3dda3e7f1b38c881              192 Release
- 6d240da4b703b82f3d61464594d03ab19165434aecb3c4abbbec8abc48cd60201c5f5787584f1739d12c3342dc87d0d71fc377460c606a8047b9f9ecbf8464f1              760 main/binary-amd64/Packages
- 621b133a9b5740d20106ef9e72ddadefdccca9d79517a9497ab86125460d980e28ca1c7964a7310cf5d3e568bc07cf3da94fa19999933121ee3629bc6208c29f              496 main/binary-amd64/Packages.gz
+ b10430fce6b8c0ab2cdad6f1ba53770febf8771bd42262e81e03371224d9a95b1418fe37024c8667498915eb101730e6c888b7af7bf5ef6822ff7ac22efc0d8a              192 Release
+ 5eb10d2870442a17f6666944fd31c3477ca89f811a7e8e7390b35e32464baa0a6c8c4264a0d3cbf12562f4e90d0907ee4b1d6bf7f40ef371fe7d1946f6194b1b              760 main/binary-amd64/Packages
+ 311ba1fd9fa0f2d42ad57501d0c581a41f3a58eb38b9edb31e7d81c1dbdcea235019bb692f99dda0c952888e644bb4ec737a53094f9f3caa3703db3759e4cf48              494 main/binary-amd64/Packages.gz
